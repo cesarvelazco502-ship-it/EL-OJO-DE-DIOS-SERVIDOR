@@ -1,0 +1,11 @@
+{
+  "name": "el-ojo-de-dios-backend",
+  "version": "1.0.0",
+  "description": "Backend de EL OJO DE DIOS (Node.js, sin dependencias)",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  }
+}
